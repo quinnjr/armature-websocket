@@ -12,8 +12,6 @@ keywords = ["websocket", "async", "realtime", "tokio", "tungstenite"]
 categories = ["network-programming", "asynchronous", "web-programming"]
 
 [dependencies]
-# Logging
-armature-log = { version = "0.3" }
 
 # WebSocket
 tokio-tungstenite = { version = "0.30", default-features = false, features = ["connect", "handshake"] }
@@ -21,15 +19,10 @@ tungstenite = "0.30"
 
 # Async runtime
 tokio = { version = "1.53", features = ["rt-multi-thread", "net", "sync", "time", "macros"] }
-tokio-stream = { version = "0.1", features = ["net"] }
 
 # HTTP (for upgrade handling)
 http = "1.5"
-http-body = "1.1"
-http-body-util = "0.1"
 bytes = "1.12"
-hyper = { version = "1.11", features = ["server", "http1"] }
-hyper-util = { version = "0.1", features = ["tokio"] }
 
 # Serialization
 serde = { version = "1.0", features = ["derive"] }
@@ -43,7 +36,6 @@ tracing = "0.1"
 
 # Utilities
 async-trait = "0.1"
-futures = "0.3"
 futures-util = { version = "0.3", features = ["sink"] }
 parking_lot = "0.12"
 dashmap = "6.2"
